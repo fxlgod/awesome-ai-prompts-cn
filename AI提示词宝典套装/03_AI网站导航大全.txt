@@ -1,0 +1,431 @@
+═══════════════════════════════════════════
+  AI网站导航大全 (2026版)
+  100+精选AI工具网站 · 分类整理
+  大白鲨资源站 @dabaishazyfx
+═══════════════════════════════════════════
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+一、对话/写作类 AI
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+1. Claude (Anthropic) — claude.ai
+   → 深度分析、长文写作首选，对话质量极高
+   → 支持超长上下文，适合论文/报告/小说创作
+
+2. Gemini — gemini.google.com
+   → Google出品，多模态能力（图片/视频理解）
+   → 免费，支持联网搜索
+
+3. Kimi Chat — kimi.moonshot.cn
+   → 国产AI，超长上下文处理能力
+   → 适合分析长文档/论文/合同
+
+4. 通义千问 — tongyi.aliyun.com
+   → 阿里出品，支持文档分析、图像理解
+   → 免费，中文能力优秀
+
+5. 文心一言 — yiyan.baidu.com
+   → 百度出品，中文搜索场景优化
+   → 支持联网搜索和文档分析
+
+6. 豆包 — doubao.com
+   → 字节跳动出品，免费好用
+   → 支持语音对话、图片理解
+
+7. DeepSeek Chat — chat.deepseek.com
+   → 国产开源模型，编程能力极强
+   → 免费，性价比超高
+
+8. Meta AI — meta.ai
+   → Meta出品，基于Llama模型
+   → 支持图像生成、对话
+
+9. Grok — x.ai
+   → xAI出品（马斯克）
+   → 实时联网，风格犀利
+
+10. Perplexity — perplexity.ai
+    → AI搜索引擎，自带来源引用
+    → 研究/调研首选
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+二、AI 绘画/图像生成
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+1. Midjourney — midjourney.com
+   → 顶级AI绘画，艺术感最强
+   → 需Discord使用
+
+2. DALL·E 3 — chatgpt.com (通过ChatGPT访问)
+   → OpenAI出品，文字理解和还原度强
+
+3. Stable Diffusion — stability.ai
+   → 开源，本地可跑，可玩性最高
+   → 搭配ComfyUI/Auto1111使用
+
+4. Leonardo AI — leonardo.ai
+   → 免费额度多，适合游戏美术
+   → 网页版，无需安装
+
+5. ComfyUI — github.com/comfyanonymous/ComfyUI
+   → SD节点式工作流，专业用户首选
+   → 可搭复杂pipeline
+
+6. Fooocus — github.com/lllyasviel/Fooocus
+   → SD简化版，一键出图
+   → 对新手友好
+
+7. Clipdrop — clipdrop.co
+   → Stability AI出品
+   → 抠图/扩图/换背景等工具集合
+
+8. Playground AI — playgroundai.com
+   → 网页版AI绘画，免费额度多
+   → 适合快速试效果
+
+9. DreamStudio — dreamstudio.ai
+   → Stability AI官方
+   → 参数调节方便
+
+10. Canva AI — canva.com
+    → 设计+AI绘画一体化
+    → 适合做海报/社交媒体图
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+三、AI 视频生成
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+1. Sora — sora.com (未公开)
+   → OpenAI视频生成，效果惊艳
+
+2. Runway Gen-3 — runwayml.com
+   → 专业级AI视频，文字/图片转视频
+   → 付费，质量高
+
+3. Pika Labs — pika.art
+   → 文字/图片转视频，上手简单
+   → 免费额度可用
+
+4. Kling — kling.kuaishou.com
+   → 快手出品，国产AI视频
+   → 效果拔尖
+
+5. Vidu — vidu.studio
+   → 清华大学团队出品
+   → 文生视频+图生视频
+
+6. CapCut — capcut.cn
+   → 剪映，内置AI功能丰富
+   → AI剪辑/数字人/文案生成
+
+7. HeyGen — heygen.com
+   → AI数字人视频生成
+   → 适合做口播/教学视频
+
+8. D-ID — did.com
+   → 照片说话，AI数字人头像
+   → 适合做AI讲师
+
+9. InVideo — invideo.io
+   → AI视频制作平台
+   → 模板丰富，快速出片
+
+10. Pictory — pictory.ai
+    → 长文转短视频
+    → 适合做内容营销
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+四、AI 编程/代码
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+1. GitHub Copilot — github.com/features/copilot
+   → 代码补全，VS Code插件
+   → 编程效率神器
+
+2. Cursor — cursor.sh
+   → AI-first IDE，内置GPT-4
+   → 直接对话改代码
+
+3. Windsurf — codeium.com
+   → 另一个AI IDE，免费
+   → 智能代码补全+搜索
+
+4. Replit — replit.com
+   → 在线IDE+AI编程助手
+   → 适合快速原型
+
+5. Claude Artifacts — claude.ai
+   → 直接生成网页/App原型
+   → 所见即所得
+
+6. TabNine — tabnine.com
+   → 老牌AI代码补全
+   → 支持本地模型
+
+7. CodeWhisperer — AWS
+   → 亚马逊出品，免费
+   → 支持多种语言
+
+8. DeepSeek Coder — deepseek.com
+   → 开源编程模型，表现优异
+   → 可本地部署
+
+9. Phind — phind.com
+   → AI编程搜索引擎
+   → 针对开发者优化
+
+10. v0.dev — v0.dev
+    → Vercel出品，AI生成前端组件
+    → 生成React/Next.js代码
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+五、AI 办公/效率
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+1. Notion AI — notion.so
+   → 笔记+AI助手
+   → 写文档/总结/翻译一气呵成
+
+2. Gamma — gamma.app
+   → AI生成PPT演示文稿
+   → 输入主题自动出幻灯片
+
+3. Beautiful AI — beautiful.ai
+   → AI设计PPT
+   → 排版自动优化
+
+4. Tome — tome.app
+   → AI叙事型演示文稿
+   → 适合故事化展示
+
+5. Otter.ai — otter.ai
+   → 会议录音+自动转文字
+   → AI生成会议纪要
+
+6. Fireflies — fireflies.ai
+   → 会议记录AI
+   → 支持多种会议平台
+
+7. Grammarly — grammarly.com
+   → AI写作助手（英文）
+   → 语法检查+润色
+
+8. Deepl Write — deepl.com
+   → 翻译+写作优化
+   → 翻译质量公认最好
+
+9. 讯飞听见 — iflyrec.com
+   → 语音转文字
+   → 中文识别准确率高
+
+10. 钉钉/飞书AI
+    → 内置AI功能
+    → 会议总结/文档生成
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+六、AI 音乐/音频
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+1. Suno — suno.com
+   → AI音乐生成，词曲一条龙
+   → 效果好得离谱
+
+2. Udio — udio.com
+   → 另一个AI音乐生成
+   → 风格多样
+
+3. ElevenLabs — elevenlabs.io
+   → AI语音克隆+配音
+   → 音质最好，多语言
+
+4. Resemble AI — resemble.ai
+   → AI语音合成
+   → 支持情感控制
+
+5. Adobe Podcast — podcast.adobe.com
+   → AI音频处理
+   → 一键降噪+音质增强
+
+6. Krisp — krisp.ai
+   → AI降噪
+   → 实时消除背景噪音
+
+7. Murf.ai — murf.ai
+   → AI配音
+   → 适合做视频画外音
+
+8. Descript — descript.com
+   → AI视频+音频编辑
+   → 像编辑文本一样编辑音频
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+七、AI 学习/研究
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+1. Consensus — consensus.app
+   → AI学术搜索引擎
+   → 只引用论文，带引用
+
+2. Elicit — elicit.com
+   → AI研究助手
+   → 自动提取论文关键信息
+
+3. Scite — scite.ai
+   → 论文引用分析
+   → 显示谁引用了、怎么评价
+
+4. Scholar GPT (ChatGPT插件)
+   → 学术搜索+分析
+   → 快速找论文
+
+5. ExplainShell — explainshell.com
+   → 解释Shell命令
+   → 适合Linux学习者
+
+6. Khan Academy — khanacademy.org
+   → AI辅导老师Khanmigo
+   → 互动式学习
+
+7. Quizlet — quizlet.com
+   → AI学习卡片
+   → 自动生成测试题
+
+8. Coursera — coursera.org
+   → AI推荐课程
+   → 全球名校在线课程
+
+9. Wolfram Alpha — wolframalpha.com
+   → AI计算知识引擎
+   → 数学/科学神器
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+八、AI 数据处理/分析
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+1. Noteable — notable.com
+   → AI数据分析
+   → 用自然语言做数据探索
+
+2. Julius AI — julius.ai
+   → AI数据分析工具
+   → 上传CSV/Excel直接分析
+
+3. Obviously AI — obviously.ai
+   → AI预测分析
+   → 无需写代码做预测模型
+
+4. Akkio — akkio.com
+   → AI数据分析+预测
+   → 适合商业分析
+
+5. Tableau — tableau.com
+   → 数据可视化
+   → AI辅助分析
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+九、AI 设计/3D
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+1. Adobe Firefly — firefly.adobe.com
+   → Adobe出品，AI图像生成
+   → 集成到Photoshop
+
+2. Khroma — khroma.co
+   → AI配色工具
+   → 学习你的配色偏好
+
+3. Fontjoy — fontjoy.com
+   → AI字体搭配
+   → 一键生成字体组合
+
+4. Uizard — uizard.io
+   → AI设计原型
+   → 截图转设计稿
+
+5. Galileo AI — galileo.ai
+   → AI生成UI设计
+   → 文字描述生成界面
+
+6. Meshy — meshy.ai
+   → AI 3D模型生成
+   → 文字/图片转3D
+
+7. Luma AI — lumalabs.ai
+   → 3D扫描+NeRF
+   → 手机拍照生成3D场景
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+十、AI 提示词/指令资源
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+1. PromptBase — promptbase.com
+   → 提示词交易市场
+   → 买/卖优质提示词
+
+2. FlowGPT — flowgpt.com
+   → 提示词社区
+   → 别人分享的优质提示词
+
+3. PromptHero — prompthero.com
+   → 绘画提示词搜索引擎
+   → 搜风格找灵感
+
+4. Public Prompts — publicprompts.art
+   → 免费SD提示词分享
+   → Stable Diffusion聚焦
+
+5. Learn Prompting — learnprompting.org
+   → 提示词学习课程
+   → 从入门到高级
+
+6. Prompt Engineering Guide — promptingguide.ai
+   → 提示词工程指南
+   → 含大量技术细节
+
+7. Awesome ChatGPT Prompts (GitHub)
+   → GitHub上的提示词合集
+   → 社区维护更新快
+
+8. 本宝典！（你就是最大赢家 😎）
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+十一、AI 社区/资讯
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+1. Hugging Face — huggingface.co
+   → AI界的GitHub
+   → 模型/数据集/应用
+
+2. Reddit r/artificial
+   → AI国际社区
+   → 最新动态讨论
+
+3. 即刻 — okjike.com
+   → 国内AI社区活跃
+   → 关注AI领域博主
+
+4. 知乎 — zhihu.com
+   → AI深度讨论
+   → 关注AI话题
+
+5. GitHub — github.com
+   → 看开源AI项目
+   → 每日趋势
+
+6. Paper With Code — paperswithcode.com
+   → 论文+代码
+   → 看最新AI研究成果
+
+7. Product Hunt — producthunt.com
+   → 新产品发现
+   → AI工具上新必看
+
+8. 大白鲨资源站 @dabaishazyfx
+   → 每日更新AI资源和工具
+   → 不用到处找了，这里都有 😎
+
+═══════════════════════════════════════════
+  整理：大白鲨资源站
+  频道：@dabaishazyfx
+  交流群：@dabaishazyjl
+═══════════════════════════════════════════
